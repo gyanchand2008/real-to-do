@@ -1,0 +1,16 @@
+{
+    "name": "Real To Do",
+    "short_name": "RealToDo",
+    "description": "A mindful task scheduler",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#fdfbf7",
+    "theme_color": "#f4f7f4",
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "64x64 32x32 24x24 16x16",
+            "type": "image/x-icon"
+        }
+    ]
+}
